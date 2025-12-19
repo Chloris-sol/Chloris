@@ -1,0 +1,6 @@
+[submodule "solana-smart-contract"]
+	path = solana-smart-contract
+	url = https://github.com/Chloris-sol/Chloris-sol-contract
+[submodule "main-app"]
+	path = main-app
+	url = https://github.com/Chloris-sol/Chloris_app_fe
