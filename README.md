@@ -12,11 +12,9 @@
 
 | Resource | Link |
 |----------|------|
-| **Pitch Video** | [Watch on YouTube](#) <!-- Replace with your video link --> |
-| **Pitch Deck** | [View Presentation](#) <!-- Replace with your deck link --> |
-| **Live Demo** | [app.chloris.finance](#) <!-- Replace with your website --> |
+| **Pitch Video** | [Watch on YouTube](https://youtu.be/H3a_owziBuc) <!-- Replace with your video link --> |
 | **Program (Devnet)** | [`EPXZw55QLASXbSQHsqbXQSPudkLh1ccPyJVZBcqDRATn`](https://explorer.solana.com/address/EPXZw55QLASXbSQHsqbXQSPudkLh1ccPyJVZBcqDRATn?cluster=devnet) |
-| **Whitepaper** | [Read Documentation](#) <!-- Replace with whitepaper link --> |
+
 
 ---
 
@@ -304,7 +302,6 @@ This project is licensed under the MIT License
 Built by the Chloris team for a sustainable DeFi future.
 
 - **Olaniran Samad Babatunde** - [@web3_synergy](https://x.com/web3_synergy)
-- **Grant Eke** - [@thesquarebob](https://x.com/thesquarebob)
 - **Yatharth Singh Panwar** - [@yatharthpnwr](https://x.com/yatharthpnwr)
 - **Aakash Jaiswal** - [@Aakash_jais03](https://x.com/Aakash_jais03)
 - **Dharmin Nagar** - [@dharminnagar](https://x.com/dharminnagar)
